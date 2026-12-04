@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草幽幽 | 城市绿疗生活品牌官方网站</title>
+<meta name="description" content="青草幽幽是一个专注城市绿疗生活方式的品牌，提供阳台花园、香草疗愈与自然手作体验，让自然走进日常。">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "青草幽幽",
+  "url": "https://www.qingcaoyouyou.com/",
+  "description": "青草幽幽专注于城市绿疗生活方式，提供阳台花园设计、香草疗愈与自然手作体验。",
+  "slogan": "让自然住进日常",
+  "foundingDate": "2018-04-12",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江",
+    "addressLocality": "杭州",
+    "streetAddress": "西湖区青芝坞绿谷园区 8 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-571-8800-2026",
+    "contactType": "customer service"
+  }
+}
+</script>
+<style>
+:root{
+  --green-900:#1e3d2c;
+  --green-700:#2f6b4f;
+  --green-500:#4f9170;
+  --green-200:#c4e0d0;
+  --green-50:#eef6f1;
+  --clay:#b9764e;
+  --clay-soft:#f0dccb;
+  --sky:#e6eff3;
+  --ink:#22312a;
+  --ink-soft:#516c60;
+  --line:#d6e4dc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,61,44,.10);
+  --shadow-sm:0 4px 14px rgba(30,61,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--green-50);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-700);text-decoration:none}
+a:hover{color:var(--green-500)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--green-900);font-weight:700}
+p{margin:0 0 1em}
+.container{width:92%;max-width:1160px;margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--green-700);color:#fff;padding:10px 16px;border-radius:8px;z-index:999}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--green-900);letter-spacing:.02em}
+.brand-mark{
+  width:36px;height:36px;border-radius:50% 50% 50% 8px;
+  background:linear-gradient(140deg,var(--green-500),var(--green-700));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:1rem;color:var(--green-900);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:8px 14px;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--green-50);color:var(--green-700);outline:none}
+.main-nav a:focus-visible{box-shadow:0 0 0 2px var(--green-500)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  padding:72px 0 84px;
+  background:
+    radial-gradient(1000px 420px at 82% -10%, rgba(79,145,112,.20), transparent 70%),
+    linear-gradient(180deg,#f7fbf8 0%,var(--green-50) 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(185,118,78,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;letter-spacing:.14em;
+  color:var(--green-700);background:var(--white);border:1px solid var(--line);
+  padding:6px 14px;border-radius:999px;margin-bottom:20px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--clay)}
+h1{font-size:clamp(2rem,4.4vw,3.2rem);letter-spacing:.02em}
+.hero-lead{font-size:1.08rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:12px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--green-700);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--green-900);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--green-900)}
+.btn-ghost:hover{border-color:var(--green-500);color:var(--green-700);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.95);
+  border-radius:14px;padding:12px 16px;font-size:.85rem;color:var(--green-900);box-shadow:var(--shadow-sm);
+}
+.hero-badge strong{display:block;font-size:1.3rem;color:var(--green-700)}
+
+/* ===== Stats strip ===== */
+.stats{background:var(--green-900);color:#e7f2ec;padding:32px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat-num{font-size:1.8rem;font-weight:800;color:#fff;display:block;line-height:1.2}
+.stat-label{font-size:.86rem;color:#b9d5c6;letter-spacing:.04em}
+
+/* ===== Section base ===== */
+section{padding:72px 0}
+.section-head{max-width:720px;margin-bottom:36px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-tag{
+  font-size:.78rem;letter-spacing:.16em;color:var(--clay);font-weight:700;display:block;margin-bottom:10px;
+}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.section-desc{color:var(--ink-soft);font-size:1rem}
+
+/* ===== About ===== */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.about-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:1/1;object-fit:cover;width:100%;transition:transform .6s ease}
+.about-figure:hover img{transform:scale(1.04)}
+.about-points{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.about-points li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-soft)}
+.dot{
+  flex:0 0 auto;width:9px;height:9px;border-radius:50%;margin-top:9px;
+  background:var(--green-500);
+}
+
+/* ===== Services cards ===== */
+.services{background:linear-gradient(180deg,var(--green-50),#fbfdfc)}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--green-200)}
+.card:focus-within{box-shadow:var(--shadow);border-color:var(--green-500)}
+.card-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--green-50);color:var(--green-700);font-size:1.3rem;margin-bottom:16px;
+  border:1px solid var(--green-200);
+}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p{color:var(--ink-soft);font-size:.92rem;margin:0}
+.card .meta{display:block;margin-top:14px;font-size:.8rem;color:var(--clay);letter-spacing:.05em}
+
+/* ===== Filter / Journal ===== */
+.journal{background:var(--white)}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:28px}
+.filter-chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:7px 16px;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--green-500);color:var(--green-700)}
+.chip.active{background:var(--green-700);border-color:var(--green-700);color:#fff}
+.search-box{position:relative;min-width:220px;flex:0 1 280px}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:10px;border:1px solid var(--line);
+  font-size:.9rem;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--green-500);box-shadow:0 0 0 3px rgba(79,145,112,.18)}
+.search-box::before{
+  content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  color:var(--green-500);font-size:1.05rem;
+}
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:20px 20px 22px;flex:1;display:flex;flex-direction:column}
+.article-tag{font-size:.72rem;letter-spacing:.1em;color:var(--clay);font-weight:700;margin-bottom:8px}
+.article h3{font-size:1.02rem;margin-bottom:8px}
+.article p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.article-foot{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:.8rem;color:var(--ink-soft)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;display:inline-flex;gap:6px;align-items:center;
+}
+.like-btn:hover{border-color:var(--green-500);color:var(--green-700)}
+.like-btn.liked{background:var(--green-50);border-color:var(--green-500);color:var(--green-700);font-weight:600}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:40px 0;grid-column:1/-1}
+.empty-tip.show{display:block}
+
+/* ===== Story timeline ===== */
+.story{background:linear-gradient(180deg,#fbfdfc,var(--green-50))}
+.timeline{position:relative;margin:0;padding:0;list-style:none;display:grid;gap:22px}
+.timeline::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:2px;background:var(--green-200)}
+.timeline li{position:relative;padding-left:44px}
+.timeline li::before{
+  content:"";position:absolute;left:5px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--green-500);
+}
+.timeline strong{color:var(--clay);margin-right:8px;font-size:.9rem;letter-spacing:.05em}
+
+/* ===== FAQ ===== */
+.faq{background:var(--white)}
+.faq-list{display:grid;gap:12px;max-width:840px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--green-500)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-size:1rem;
+  font-weight:600;color:var(--green-900);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--green-500);outline-offset:-2px}
+.faq-q .ind{color:var(--green-500);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{color:var(--ink-soft);font-size:.93rem;margin:0 0 18px}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ===== Contact / CTA ===== */
+.contact{background:var(--green-900);color:#dcece3;padding:76px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact h2{color:#fff}
+.contact p{color:#bcd6c8}
+.contact-info{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px;font-size:.93rem}
+.contact-info li{display:flex;gap:10px}
+.contact-info b{color:#fff;font-weight:600}
+.form-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:28px}
+.form-card label{display:block;font-size:.85rem;color:#c8ddd2;margin-bottom:6px}
+.form-card input,.form-card textarea{
+  width:100%;padding:11px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.2);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.92rem;font-family:inherit;margin-bottom:16px;
+}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#8fb4a2}
+.form-card input:focus,.form-card textarea:focus{outline:none;border-color:var(--green-200);background:rgba(255,255,255,.14)}
+.form-card .btn-primary{background:var(--green-500);width:100%}
+.form-card .btn-primary:hover{background:#5caa83}
+.form-note{font-size:.8rem;color:#9dbfad;margin:12px 0 0;text-align:center}
+
+/* ===== Footer ===== */
+.site-footer{background:#162a20;color:#a9c4b6;padding:48px 0 24px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:#a9c4b6}
+.site-footer a:hover{color:#fff}
+.footer-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;margin-bottom:12px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#7f9c8b}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--green-900);color:#fff;padding:12px 22px;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--green-700);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--green-900)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{gap:36px}
+  .card-grid,.article-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{gap:32px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:0;padding:10px 4%}
+  .main-nav a{padding:12px 14px;border-radius:8px}
+  .hero{padding:48px 0 56px}
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  section{padding:52px 0}
+  .card-grid,.article-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{flex:1 1 auto;width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:24px;text-align:left}
+  .timeline li{padding-left:38px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="青草幽幽首页">
+      <span class="brand-mark" aria-hidden="true">草</span>
+      <span>青草幽幽</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#services">绿疗服务</a></li>
+        <li><a href="#journal">自然手记</a></li>
+        <li><a href="#story">成长足迹</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">城市绿疗 · 自然生活方式</span>
+        <h1>青草幽幽</h1>
+        <p class="hero-lead">在高密度城市里，为每一次呼吸留一块柔软的绿地。青草幽幽以阳台花园、香草疗愈和自然手作为入口，把青草幽幽般的安静气息带进窗台、客厅与社区，让日常拥挤的生活重新长出呼吸的缝隙。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">了解绿疗服务</a>
+          <a class="btn btn-ghost" href="#journal">阅读自然手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80" alt="晨光中青草幽幽的城市阳台花园一角" width="900" height="765" loading="eager">
+        <figcaption class="hero-badge"><strong>第 9 年</strong>与 4 万多个家庭一起养绿</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="品牌数据">
+    <div class="container stats-grid">
+      <div><span class="stat-num">42,000+</span><span class="stat-label">服务过的城市家庭</span></div>
+      <div><span class="stat-num">186</span><span class="stat-label">已落地阳台花园案例</span></div>
+      <div><span class="stat-num">27</span><span class="stat-label">合作社区与共享花园</span></div>
+      <div><span class="stat-num">98%</span><span class="stat-label">课程学员回头率</span></div>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80" alt="青草幽幽主理人在庭院中修剪香草绿植" width="800" height="800" loading="lazy">
+      </figure>
+      <div>
+        <span class="section-tag">BRAND PHILOSOPHY</span>
+        <h2>让青草幽幽，成为可被触摸的日常</h2>
+        <p class="section-desc">青草幽幽始于 2018 年杭州一间 12 平方米的阳台工作室。我们相信，绿意不该只存在于公园和假期，它应该像一杯温水一样，随手可及、随时陪伴。于是我们把园艺、香草和手作整理成一套城市人易上手的绿疗方法。</p>
+        <p>从一盆薄荷的香气开始，到一整面绿墙的四季变化，青草幽幽关注的是人与植物之间真实发生的互动：什么时候浇水、叶尖为什么发黄、孩子第一次闻到迷迭香时的表情。我们不做高高在上的园艺展示，只做能住进生活的青草幽幽。</p>
+        <ul class="about-points">
+          <li><span class="dot" aria-hidden="true"></span><span><b>低门槛养护</b>：按光照、湿度、养护时间分级，新手也能养活的植物组合。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>可持续材料</b>：可降解种植盆、雨水收集器与本地化土壤配方。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>感官疗愈</b>：以气味、触感与声音为核心的香草疗愈课程。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">SERVICES</span>
+        <h2>四类绿疗服务，把青草幽幽种进生活</h2>
+        <p class="section-desc">无论你有一方南向阳台、一扇朝北的窗，还是只想从一盆香草开始，都能在青草幽幽找到适合自己的入口。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⌂</div>
+          <h3>阳台花园设计</h3>
+          <p>从测量光照到配置植物，一对一完成从平面到落地的阳台改造。适合 3 至 12 平方米的普通住宅阳台，兼顾青草幽幽的层次感与实用收纳。</p>
+          <span class="meta">上门勘测 · 平均周期 3 周</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">❀</div>
+          <h3>香草疗愈课程</h3>
+          <p>以迷迭香、薄荷、罗勒、薰衣草为线索，通过闻香、揉叶、煮茶等方式放松神经，课程中会带走一盆属于自己的香草。</p>
+          <span class="meta">小班 8 人 · 每周末开班</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✂</div>
+          <h3>自然手作工坊</h3>
+          <p>用修剪下来的枝叶制作植物拓印、草编小物与干花香囊，让青草幽幽的边角料回到生活，而不是成为垃圾。</p>
+          <span class="meta">亲子友好 · 材料全包</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◎</div>
+          <h3>社区共享花园</h3>
+          <p>与街道、物业共建屋顶与街角花园，居民认领种植箱，定期共同打理，让青草幽幽在邻里之间生长出关系。</p>
+          <span class="meta">已落地 27 个社区</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✉</div>
+          <h3>季节性植物订阅</h3>
+          <p>按节气寄送当季易养植物与养护卡片，每季度一次。附赠青草幽幽手写养护提示，让绿意按时抵达。</p>
+          <span class="meta">季度配送 · 可随时暂停</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">☼</div>
+          <h3>企业绿疗团建</h3>
+          <p>为办公空间设计绿植动线与香草角，配合半日工作坊，帮助团队在忙碌节奏中找回青草幽幽式的专注与平静。</p>
+          <span class="meta">半日 / 全日可定制</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="journal" id="journal">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">JOURNAL</span>
+        <h2>自然手记：关于青草幽幽的观察与记录</h2>
+        <p class="section-desc">来自阳台、社区花园和香草桌边的真实经验。用标签筛选或输入关键词，找到你关心的绿疗话题。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filter-chips" role="group" aria-label="文章标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="阳台">阳台</button>
+          <button class="chip" data-tag="香草">香草</button>
+          <button class="chip" data-tag="养护">养护</button>
+          <button class="chip" data-tag="社区">社区</button>
+        </div>
+        <div class="search-box">
+          <label for="journalSearch" class="skip">搜索手记</label>
+          <input type="search" id="journalSearch" placeholder="搜索手记关键词，如 薄荷">
+        </div>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article" data-tag="阳台" data-text="小阳台 光照 布局 南向 绿意">
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=700&q=80" alt="南向小阳台上层次分明的青草幽幽绿植布置" width="700" height="438" loading="lazy">
+          <div class="article-body">
+            <span class="article-tag">阳台 · 空间</span>
+            <h3>4 平方米小阳台，如何做出青草幽幽的层次感</h3>
+            <p>利用高低错落的置物架、垂吊植物与地面盆栽，把有限面积分成三个视线层次，小阳台也能拥有立体的绿意。</p>
+            <div class="article-foot"><span>2026 年 11 月 18 日</span><button class="like-btn" data-likes="126" aria-pressed="false">♡ <span class="like-count">126</span></button></div>
+          </div>
+        </article>
+        <article class="article" data-tag="香草" data-text="薄荷 迷迭香 香气 疗愈 冲泡">
+          <img src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=700&q=80" alt="窗台上新鲜薄荷与迷迭香等香草植物近景" width="700" height="438" loading="lazy">
+          <div class="article-body">
+            <span class="article-tag">香草 · 疗愈</span>
+            <h3>薄荷、迷迭香与罗勒：三种香草的城市养护笔记</h3>
+            <p>香味是最快抵达情绪的通道。记录三种常见香草在室内窗台的光照需求、浇水节奏与采收方式，让青草幽幽常伴手边。</p>
+            <div class="article-foot"><span>2026 年 11 月 6 日</span><button class="like-btn" data-likes="203" aria-pressed="false">♡ <span class="like-count">203</span></button></div>
+          </div>
+        </article>
+        <article class="article" data-tag="养护" data-text="浇水 黄叶 新手 植物 问题">
+          <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=80" alt="园艺剪刀修剪绿植叶片进行日常养护" width="700" height="438" loading="lazy">
+          <div class="article-body">
+            <span class="article-tag">养护 · 入门</span>
+            <h3>新手养绿最常犯的 5 个错误，黄叶多半来自这里</h3>
+            <p>浇水过勤、盆底积水、光照误判是新手最常见的三个问题。本文整理了一份可对照检查的青草幽幽养护清单。</p>
+            <div class="article-foot"><span>2026 年 10 月 22 日</span><button class="like-btn" data-likes="158" aria-pressed="false">♡ <span class="like-count">158</span></button></div>
+          </div>
+        </article>
+        <article class="article" data-tag="社区" data-text="共享花园 邻里 认领 屋顶">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=80" alt="社区居民共同打理的青草幽幽共享花园" width="700" height="438" loading="lazy">
+          <div class="article-body">
+            <span class="article-tag">社区 · 共建</span>
+            <h3>一块屋顶菜园，如何让陌生邻居开始打招呼</h3>
+            <p>记录杭州某小区屋顶共享花园的第一年：认领制度、轮值浇水与收获分享，让青草幽幽成为邻里关系的黏合剂。</p>
+            <div class="article-foot"><span>2026 年 10 月 9 日</span><button class="like-btn" data-likes="97" aria-pressed="false">♡ <span class="like-count">97</span></button></div>
+          </div>
+        </article>
+        <article class="article" data-tag="阳台" data-text="北向 耐阴 蕨类 常春藤 选择">
+          <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=700&q=80" alt="北向窗边耐阴蕨类植物形成青草幽幽的绿意" width="700" height="438" loading="lazy">
+          <div class="article-body">
+            <span class="article-tag">阳台 · 选品</span>
+            <h3>北向阳台不放弃：7 种耐阴植物推荐</h3>
+            <p>光照不足的北向空间同样可以有青草幽幽的质感，蕨类、常春藤与一叶兰是相对稳妥的起点。</p>
+            <div class="article-foot"><span>2026 年 9 月 27 日</span><button class="like-btn" data-likes="184" aria-pressed="false">♡ <span class="like-count">184</span></button></div>
+          </div>
+        </article>
+        <article class="article" data-tag="香草" data-text="香囊 拓印 手作 枯枝 利用">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=80" alt="自然手作工坊中用香草枝叶制作干花香囊" width="700" height="438" loading="lazy">
+          <div class="article-body">
+            <span class="article-tag">香草 · 手作</span>
+            <h3>修剪下来的枝叶别扔：三种零浪费用法</h3>
+            <p>做干花香囊、植物拓印或堆肥茶，把青草幽幽的边角料重新利用，手作过程本身就是一次安静的疗愈。</p>
+            <div class="article-foot"><span>2026 年 9 月 12 日</span><button class="like-btn" data-likes="143" aria-pressed="false">♡ <span class="like-count">143</span></button></div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip">没有找到匹配的手记，换个标签或关键词试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">MILESTONES</span>
+        <h2>青草幽幽的成长足迹</h2>
+        <p class="section-desc">从一间阳台工作室出发，青草幽幽一直围绕"人与植物如何相互照顾"做小而持续的事。</p>
+      </div>
+      <div class="about-grid">
+        <ol class="timeline">
+          <li><strong>2018</strong>杭州 12 平方米阳台工作室成立，开始为邻居做香草盆栽。</li>
+          <li><strong>2020</strong>上线第一套阳台花园分级养护方案，服务家庭突破 3,000 户。</li>
+          <li><strong>2022</strong>香草疗愈课程走进写字楼，与企业合作开办午间绿疗工作坊。</li>
+          <li><strong>2024</strong>启动社区共享花园计划，首批 8 个屋顶花园落地。</li>
+          <li><strong>2026</strong>发布青草幽幽城市绿疗白皮书，开放季节订阅服务。</li>
+        </ol>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=80" alt="社区共享花园中居民共同栽种青草幽幽绿植" width="800" height="800" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-tag">FAQ</span>
+        <h2>关于青草幽幽的常见问题</h2>
+        <p class="section-desc">整理自客服与课程现场的高频提问，点击问题展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有园艺经验，能参加香草疗愈课程吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。青草幽幽的入门课程从认识工具和闻香开始，不讲复杂的植物学，重点是放松和体验。课程结束会带走一盆自己配好的香草，并附上养护卡片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">北向阳台真的能种出青草幽幽的感觉吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，关键是选对植物。蕨类、常春藤、一叶兰等耐阴品种在散射光下状态稳定，再配合浅色花盆和镜面元素提亮，同样能做出安静的绿意层次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阳台花园设计的流程和费用是怎样的？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>流程为线上沟通、上门勘测、方案报价、施工落地与三个月养护回访。费用按面积、材料与植物配置综合计算，勘测后会给出明细清单，不含隐藏收费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">季节订阅可以随时暂停或取消吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。订阅按季度配送，你可以在下一次配送前暂停或取消，已支付的当期不变，剩余期数会原路退还。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区共享花园如何申请共建？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>由业主委员会、物业或街道发起申请，青草幽幽会进行现场评估，提供种植箱、土壤与首批植物，并组织一次居民种植培训。每年开放若干共建名额。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>和青草幽幽聊一聊你的阳台</h2>
+        <p>告诉我们你的空间朝向、面积和希望获得的绿疗体验，我们会在两个工作日内回复一份初步建议。</p>
+        <ul class="contact-info">
+          <li><span aria-hidden="true">◎</span><span><b>工作室地址</b>：浙江杭州西湖区青芝坞绿谷园区 8 号</span></li>
+          <li><span aria-hidden="true">✆</span><span><b>咨询电话</b>：+86 571 8800 2026</span></li>
+          <li><span aria-hidden="true">✉</span><span><b>联系邮箱</b>：hello@qingcaoyouyou.com</span></li>
+          <li><span aria-hidden="true">◷</span><span><b>开放时间</b>：周二至周日 10:00–18:00</span></li>
+        </ul>
+      </div>
+      <form class="form-card" id="contactForm" novalidate>
+        <label for="cName">你的称呼</label>
+        <input id="cName" name="name" type="text" placeholder="例如：林女士" required>
+        <label for="cContact">联系方式</label>
+        <input id="cContact" name="contact" type="text" placeholder="手机号或邮箱" required>
+        <label for="cMsg">想了解的服务</label>
+        <textarea id="cMsg" name="message" rows="3" placeholder="例如：6 平方米南向阳台，想加入香草角"></textarea>
+        <button class="btn btn-primary" type="submit">提交咨询</button>
+        <p class="form-note">提交即表示同意我们仅将该信息用于本次咨询回复。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">草</span><span>青草幽幽</span></div>
+        <p>城市绿疗生活方式品牌，让青草幽幽住进每一个普通人的日常。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">阳台花园设计</a></li>
+          <li><a href="#services">香草疗愈课程</a></li>
+          <li><a href="#services">自然手作工坊</a></li>
+          <li><a href="#services">社区共享花园</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#journal">自然手记</a></li>
+          <li><a href="#story">成长足迹</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络</h4>
+        <ul>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="mailto:hello@qingcaoyouyou.com">hello@qingcaoyouyou.com</a></li>
+          <li><a href="tel:+8657188002026">+86 571 8800 2026</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青草幽幽 · 保留所有权利</span>
+      <span>浙ICP备 2026000000 号 · 让自然住进日常</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var articles=Array.prototype.slice.call(document.querySelectorAll('.article'));
+  var searchInput=document.getElementById('journalSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function filterArticles(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    articles.forEach(function(card){
+      var tagOk=activeTag==='all'||card.getAttribute('data-tag')===activeTag;
+      var text=(card.getAttribute('data-text')+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      filterArticles();
+    });
+  });
+
+  searchInput.addEventListener('input',filterArticles);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      var countEl=btn.querySelector('.like-count');
+      var current=parseInt(countEl.textContent,10)||base;
+      var next=liked?base+1:base;
+      countEl.textContent=next;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.firstChild.textContent=liked?'♥ ':'♡ ';
+      showToast(liked?'已收藏这篇手记':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var contact=document.getElementById('cContact').value.trim();
+    if(!name||!contact){
+      showToast('请填写称呼和联系方式');
+      return;
+    }
+    showToast('咨询已提交，我们会在两个工作日内联系你');
+    form.reset();
+  });
+
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
